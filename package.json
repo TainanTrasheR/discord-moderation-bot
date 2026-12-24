@@ -1,0 +1,13 @@
+{
+  "name": "bot-moderacao-discord",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Moderação automática configurável por canal de acionamento.",
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "test": "node --test"
+  },
+  "dependencies": { "discord.js": "^14.20.0" }
+}

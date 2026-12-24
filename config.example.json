@@ -1,0 +1,15 @@
+{
+  "triggerChannelId": "COLE_O_ID_DO_CANAL",
+  "logChannelId": "",
+  "deletionHours": 24,
+  "timeoutDays": 7,
+  "scope": "trigger",
+  "includeThreads": true,
+  "excludedRoleIds": [],
+  "dryRun": true,
+  "enabled": true,
+  "instantTimeout": true,
+  "logImages": false,
+  "maxImageMB": 8,
+  "maxTotalImageMB": 64
+}
